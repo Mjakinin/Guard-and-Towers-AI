@@ -1,6 +1,8 @@
 # Guard & Towers — C++ KI-Projekt
 
-Dieses Projekt enthält ein visuelles GUI-Schachspiel sowie leistungsfähige Konsolen-Tools zum Testen, Benchmarken und Spielen mit verschiedenen KI-Modellen (RandomAI, AlphaBetaAI usw.).
+Dieses Projekt enthält ein visuelles GUI-Schachspiel sowie leistungsfähige Konsolen-Tools zum Testen, Benchmarken und Spielen mit verschiedenen KI-Modellen (RandomAI, MinimaxAI, AlphaBetaAI, Transposition-Table, Principal-Variation Search, Monte-Carlo Tree Search).
+
+<img width="838" height="833" alt="image" src="https://github.com/user-attachments/assets/2a6ab2a4-8bf5-435a-9569-a31b6ff0e794" />
 
 ---
 
